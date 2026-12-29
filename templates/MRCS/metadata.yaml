@@ -1,0 +1,17 @@
+dependencies:
+  recommended:
+  - SPCoast
+description: Model Railroad Control Systems KiCad project template
+name: MRCS
+use_case: 2.7-inch DIN-rail MRCS/CMRInet node board with regulated 5V power and I2C
+variables:
+  directory_name:
+    default: '%{project_name.lower.replace('' '', ''-'')}'
+    description: Directory/repository name (used for folder structure)
+  project_filename:
+    default: '%{project_name}'
+    description: Main KiCad project filename (without extension)
+  project_name:
+    default: MRCS
+    description: Project name (used in documentation and KiCad files)
+version: 1.0.0

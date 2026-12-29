@@ -1,7 +1,7 @@
 (footprint "ESP32_DevKit_V1"
-	(version 20240108)
+	(version 20241229)
 	(generator "pcbnew")
-	(generator_version "8.0")
+	(generator_version "9.0")
 	(layer "F.Cu")
 	(property "Reference" "MCU0"
 		(at -24.618 -41.384 0)
@@ -20,19 +20,6 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(uuid "6ab122ae-2a79-43d9-aa25-998b18a60bf4")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
-	(property "Footprint" ""
-		(at -37.318 25.41 0)
-		(unlocked yes)
-		(layer "F.Fab")
-		(hide yes)
-		(uuid "4d56e5d9-d4f1-4ca7-b564-f19d656b7876")
 		(effects
 			(font
 				(size 1 1)
@@ -154,7 +141,7 @@
 			(width 0.127)
 			(type solid)
 		)
-		(fill none)
+		(fill no)
 		(layer "F.SilkS")
 		(uuid "3a6dc5db-7736-4167-8f3d-29d27fd50164")
 	)
@@ -165,7 +152,7 @@
 			(width 0.127)
 			(type solid)
 		)
-		(fill none)
+		(fill no)
 		(layer "F.SilkS")
 		(uuid "a57f67eb-dc4b-4ddd-a01a-d1f9e8ece8f4")
 	)
@@ -964,7 +951,8 @@
 		(thermal_bridge_angle 0)
 		(uuid "f6c8ce26-419f-44bb-88be-af37643ee9e0")
 	)
-	(model "${KICAD}/Libraries/3dmodels/SPCoast/ESP32-30pin.step"
+	(embedded_fonts no)
+	(model "${KICAD_SPCOAST_LIB}/3dmodels/SPCoast.3dshapes/ESP32-30pin.step"
 		(offset
 			(xyz -12.7 17.78 2.54)
 		)

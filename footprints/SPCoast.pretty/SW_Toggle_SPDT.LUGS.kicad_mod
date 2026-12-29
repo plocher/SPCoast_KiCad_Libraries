@@ -1,0 +1,203 @@
+(footprint "SW_Toggle_SPDT.LUGS"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "<b>Toggle Switch, Solder Lugs</b>\n<br>\nTaiway 1MD1T1B1C0M1QE: <a href=\"http://smallbear-electronics.mybigcommerce.com/dpdt-on-on-solder-term/\">http://smallbear-electronics.mybigcommerce.com/dpdt-on-on-solder-term/</a>")
+	(property "Reference" "REF**"
+		(at -4.041 0 270)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "c1fcabf0-99f6-4289-a066-e8ae9a467587")
+		(effects
+			(font
+				(size 1.2065 1.2065)
+				(thickness 0.1016)
+			)
+		)
+	)
+	(property "Value" "SPDT"
+		(at 2.794 4.445 270)
+		(layer "F.SilkS")
+		(uuid "bc7ec6c2-9e15-42ae-8787-68b5f607cf05")
+		(effects
+			(font
+				(size 1.143 1.143)
+				(thickness 0.127)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4ca7917d-e681-4988-a1e5-bf3665e5112c")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "6-lug DPDT toggle switch with solder lugs"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a882b4fd-6759-48fa-845b-de255d63ab2a")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -3.937 -7.112)
+		(end 3.937 -7.112)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "345cac5b-5759-46a0-b0b2-f25616e0fb3f")
+	)
+	(fp_line
+		(start -3.937 7.112)
+		(end -3.937 -7.112)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "060ea6ef-27ea-417e-bcb4-63bebd11e81f")
+	)
+	(fp_line
+		(start 0 -2.54)
+		(end -0.635 -1.905)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "986abacc-599d-4326-bd4a-ef1431edcc77")
+	)
+	(fp_line
+		(start 0 -2.54)
+		(end 0.635 -1.905)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d80fe38b-6f8a-46a1-9ed4-3cc64f71335b")
+	)
+	(fp_line
+		(start 0 -1.27)
+		(end 0 -2.54)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3113bcee-3b08-4ae2-873c-a2782d66e300")
+	)
+	(fp_line
+		(start 0 1.27)
+		(end 0 2.54)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "763da822-79c9-4017-944e-e019a649d312")
+	)
+	(fp_line
+		(start 0 2.54)
+		(end -0.635 1.905)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "55fb0ae2-aed8-45a0-9a84-d29b179ad280")
+	)
+	(fp_line
+		(start 0 2.54)
+		(end 0.635 1.905)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ee559f8a-2d40-472e-b9eb-bedaca75a29b")
+	)
+	(fp_line
+		(start 3.81 7.112)
+		(end -3.81 7.112)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2feef085-13d5-4527-8afb-e87810d6a03f")
+	)
+	(fp_line
+		(start 3.937 -7.112)
+		(end 3.937 7.112)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "91ef6bda-5c8b-4b5c-baad-f1275c072217")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 3.048 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "14602ac3-7bc2-4038-8f2d-3e38c6decb85")
+	)
+	(pad "1" thru_hole rect
+		(at 0 -4.834)
+		(size 3.416 3.416)
+		(drill 2.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "d7212001-4f21-451b-9393-90fde5fca87b")
+	)
+	(pad "2" thru_hole oval
+		(at 0 -0.004)
+		(size 3.416 3.416)
+		(drill 2.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "7442e055-c167-41d7-b75f-80907766cf7b")
+	)
+	(pad "3" thru_hole oval
+		(at 0 4.826)
+		(size 3.416 3.416)
+		(drill 2.4)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "3610fdf9-ca9c-4558-823b-7ada488c47bb")
+	)
+	(embedded_fonts no)
+	(model "${KICAD_SPCOAST_LIB}/3dmodels/SPCoast.3dshapes/Toggle_Switch_SPDT_PCB.step"
+		(offset
+			(xyz 0 4.445 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -0)
+		)
+	)
+)

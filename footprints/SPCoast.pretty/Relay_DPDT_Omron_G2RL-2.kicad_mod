@@ -352,7 +352,7 @@
 		(remove_unused_layers no)
 		(uuid "e5fffc09-c261-46f2-8a5f-edcd87ba8c53")
 	)
-	(model "${KICAD_DIR}/3dmodels/Relay_THT.3dshapes/Relay_DPDT_Omron_G2RL.wrl"
+	(model "${KICAD10_3DMODEL_DIR}/Relay_THT.3dshapes/Relay_DPDT_Omron_G2RL.step"
 		(offset
 			(xyz 0 0 0)
 		)

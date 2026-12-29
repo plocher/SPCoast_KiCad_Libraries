@@ -1,13 +1,13 @@
-(footprint "SILK_PowerLabel"
-	(version 20240108)
+(footprint "SILK_Label-Power"
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "8.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
 	(property "Reference" "REF**"
 		(at -5.5 2 0)
 		(layer "F.SilkS")
 		(hide yes)
-		(uuid "07504882-06ae-4050-b1db-3bbc379d3782")
+		(uuid "03e2c49a-5caf-44cd-9114-8665dca61ac5")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20,7 +20,7 @@
 		(unlocked yes)
 		(layer "F.SilkS")
 		(hide yes)
-		(uuid "e6605e70-0a25-41c2-be21-a89ea272cf47")
+		(uuid "de1b914a-11f1-4fdc-886b-2170b0e29223")
 		(effects
 			(font
 				(size 1.1684 1.1684)
@@ -29,23 +29,11 @@
 			(justify left bottom)
 		)
 	)
-	(property "Footprint" ""
-		(at 0 0 0)
-		(layer "F.Fab")
-		(hide yes)
-		(uuid "17bc0ecd-e7e6-4c25-bec6-cd28ecf3850e")
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.15)
-			)
-		)
-	)
 	(property "Datasheet" ""
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "a48f2036-186d-4c3f-b12b-f9ba3784933e")
+		(uuid "318b1611-bfc8-447d-a232-ef5f06c94a96")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -57,7 +45,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "9e465e2b-b2d7-4ef0-9674-c73ef3d49f5c")
+		(uuid "29e4f0c2-3dce-40c5-b038-4e06c8109271")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -68,7 +56,7 @@
 	(property "Voltage" "xxV"
 		(at 3 -1 0)
 		(layer "F.SilkS")
-		(uuid "edfeab94-6b2d-460e-8743-cd46a828da92")
+		(uuid "8a65bcb0-4105-421c-a22d-814563d719f2")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -79,7 +67,7 @@
 	(property "Amperage" "xxA"
 		(at 3 1 0)
 		(layer "F.SilkS")
-		(uuid "aab11f12-bba7-4e30-a5d0-9436ff3b6378")
+		(uuid "08cd8adc-c11e-47ca-a552-2c601ff2fdcc")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -87,6 +75,8 @@
 			)
 		)
 	)
+	(attr exclude_from_pos_files exclude_from_bom)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
 		(start 0 -0.3175)
 		(end 0 -1.5)
@@ -95,7 +85,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "c23a8045-d5a7-43ff-8937-5fda3db219c1")
+		(uuid "d1805e25-8106-4c36-b3d2-48f52ae513bc")
 	)
 	(fp_line
 		(start 0 0.7366)
@@ -105,7 +95,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "730d4545-c170-44a4-ba1a-35c59b378b68")
+		(uuid "dd275d71-8a11-4587-aa80-98536f696a86")
 	)
 	(fp_arc
 		(start 0.3175 -0.635)
@@ -116,7 +106,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "fbec85d6-94ae-43c7-ae17-983bec264e98")
+		(uuid "67ad2b44-123d-4486-8599-53eba7f87d63")
 	)
 	(fp_circle
 		(center 0 0)
@@ -125,15 +115,15 @@
 			(width 0.127)
 			(type solid)
 		)
-		(fill none)
+		(fill no)
 		(layer "F.SilkS")
-		(uuid "ec480674-87a9-4f69-8c7b-5457dfbcf06d")
+		(uuid "ba612dd7-1060-4015-9464-765647e23d98")
 	)
 	(fp_text user "-"
 		(at -1.6825 2.54 0)
 		(unlocked yes)
 		(layer "F.SilkS")
-		(uuid "1eaf9c9e-fde2-41d9-94d4-b104248b20c8")
+		(uuid "f80a3e87-4cf1-4af6-92a1-db6d37481cec")
 		(effects
 			(font
 				(size 1.1684 1.1684)
@@ -146,7 +136,7 @@
 		(at -0.1825 -1.0875 90)
 		(unlocked yes)
 		(layer "F.SilkS")
-		(uuid "4b1c6b1f-d238-41cd-972f-e03d29d54b3a")
+		(uuid "5aded11a-1716-4e5b-9ff7-c4b9e80a904e")
 		(effects
 			(font
 				(size 1.1684 1.1684)
@@ -155,4 +145,5 @@
 			(justify left bottom)
 		)
 	)
+	(embedded_fonts no)
 )

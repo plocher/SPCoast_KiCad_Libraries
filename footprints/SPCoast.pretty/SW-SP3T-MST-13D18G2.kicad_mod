@@ -1,0 +1,224 @@
+(footprint "SW-SP3T-MST-13D18G2"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at -4.25 -2.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "7c9ce2b8-96a0-4c51-abdf-3f3ec3f578cf")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "SW-SP3T-MST-13D18G2"
+		(at 1 -7.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "2b5f0a26-cd9b-46d4-a70f-c76de36b343f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "986497fb-2f5f-4261-b316-1a58a4abeec1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f5333ee7-36ef-4697-a4bf-45d1440408f1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -2.75 -2.25)
+		(end -2.75 -1.25)
+		(stroke
+			(width 0.127)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "0b819152-a3c3-40aa-9e1f-cef7aea889bd")
+	)
+	(fp_line
+		(start 0 -2.25)
+		(end 0 -1.25)
+		(stroke
+			(width 0.127)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "4361216f-a3e1-4c6e-be90-a62a83b335e8")
+	)
+	(fp_line
+		(start 3 -2.25)
+		(end 3 -1.25)
+		(stroke
+			(width 0.127)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "1a8c285c-8d0f-4bd7-bae6-e7acd9a9bae5")
+	)
+	(fp_rect
+		(start -6.5 -1.75)
+		(end 6.5 1.75)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "41fa7eae-5f2b-4647-88a4-6d4328e5506f")
+	)
+	(fp_rect
+		(start -0.75 -4)
+		(end 0.75 -1.75)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "f7905d53-d0bd-4499-bfe7-434a34003477")
+	)
+	(fp_circle
+		(center -5 0)
+		(end -5.5 -0.75)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "85ddec7b-984c-4f97-a3d8-1f783bc8d43c")
+	)
+	(fp_circle
+		(center 3 0)
+		(end 2.5 -0.75)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "f3236419-7a72-452f-876c-0b543c228c81")
+	)
+	(fp_text user "1"
+		(at -4.25 1.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "0274e41b-eaf4-4d54-9838-eef11b19c9d9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "C"
+		(at -2.75 1.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "9cc52b87-4ad0-44a5-bfeb-d1fce13bb49b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "2"
+		(at 1.25 1.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "072cfd2c-aae0-4c77-88e1-c6bf289edf32")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "3"
+		(at 3.75 1.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "b42dcc8c-7d11-480e-8d9e-348e120314b1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "${REFERENCE}"
+		(at -0.5 -6 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "7ecd5334-3ab5-43c1-8076-6c3111a65881")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -4 3)
+		(size 1.2 2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.227273)
+		(uuid "96f5ea2a-1a3a-4235-ba8c-8543201ff431")
+	)
+	(pad "2" smd roundrect
+		(at -2 3)
+		(size 1.2 2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.227273)
+		(uuid "1fc8f389-885f-4185-af4b-70c66edf77f9")
+	)
+	(pad "3" smd roundrect
+		(at 2 3)
+		(size 1.2 2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.227273)
+		(uuid "c122a0eb-115f-4a6a-a0c2-07463838c654")
+	)
+	(pad "4" smd roundrect
+		(at 4 3)
+		(size 1.2 2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.227273)
+		(uuid "6c879d6d-b6e0-4b73-a961-08fd89051583")
+	)
+	(embedded_fonts no)
+)

@@ -262,7 +262,7 @@
 		(roundrect_rratio 0.25)
 		(uuid "c9761b48-9e0e-49d7-8a73-4e53ce23d384")
 	)
-	(model "${KICAD8_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.wrl"
+	(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.step"
 		(offset
 			(xyz 0 0 0)
 		)
@@ -273,4 +273,35 @@
 			(xyz 0 0 0)
 		)
 	)
+
+(fp_line
+    (start -0.9 -0.65)
+    (end -0.5 -0.65)
+    (stroke (width 0.2032) (type solid))
+    (layer "F.SilkS")
+  )
+(fp_line
+    (start -0.5 -0.65)
+    (end 0.9 -0.65)
+    (stroke (width 0.2032) (type solid))
+    (layer "F.SilkS")
+  )
+(fp_line
+    (start -0.9 0.65)
+    (end -0.5 0.65)
+    (stroke (width 0.2032) (type solid))
+    (layer "F.SilkS")
+  )
+(fp_line
+    (start -0.5 0.65)
+    (end 0.9 0.65)
+    (stroke (width 0.2032) (type solid))
+    (layer "F.SilkS")
+  )
+(fp_line
+    (start -0.5 -0.65)
+    (end -0.5 0.65)
+    (stroke (width 0.2032) (type solid))
+    (layer "F.SilkS")
+  )
 )

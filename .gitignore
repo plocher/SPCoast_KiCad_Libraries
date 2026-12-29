@@ -9,6 +9,13 @@
 *.kicad_pcb-bak
 *.kicad_sch-bak
 *-backups
+backups/
+.history/
+__pycache__/
+*.pyc
+.pytest_cache/
+MATCH
+SEARCH
 *.kicad_prl
 *.sch-bak
 *~

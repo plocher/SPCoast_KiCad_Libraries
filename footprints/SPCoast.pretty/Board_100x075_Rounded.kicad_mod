@@ -1,14 +1,14 @@
 (footprint "Board_100x075_Rounded"
-	(version 20240108)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "8.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
 	(property "Reference" "Board"
 		(at -0.244 5.27 0)
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "8d7df85f-9b2f-408a-ba08-4fe4ccfa85db")
+		(uuid "933031d5-6ad5-4429-aea1-f9e25231eaf4")
 		(effects
 			(font
 				(size 2.54 2.54)
@@ -22,21 +22,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "b163cdec-e57c-47c1-a922-7950315b8b88")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify left)
-		)
-	)
-	(property "Footprint" "SPCoast:Board_100x075_Rounded"
-		(at 0.254 1.778 0)
-		(unlocked yes)
-		(layer "F.Fab")
-		(hide yes)
-		(uuid "789289df-b79c-4433-8822-d020b5b90482")
+		(uuid "31c512d3-b002-4861-86e4-11305badfb87")
 		(effects
 			(font
 				(size 1 1)
@@ -50,7 +36,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "c792b24b-4847-4e83-8379-57035f5f37ee")
+		(uuid "16faca6c-f92e-4d72-a081-4bd1835eb7b5")
 		(effects
 			(font
 				(size 1 1)
@@ -63,7 +49,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "c191dbb7-c3cf-4414-ad94-1eef0655abf3")
+		(uuid "0dbfb1a6-1bee-4204-8860-a4afe5867260")
 		(effects
 			(font
 				(size 1 1)
@@ -71,6 +57,8 @@
 			)
 		)
 	)
+	(attr exclude_from_pos_files exclude_from_bom)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
 		(start 0 -10)
 		(end 0 -90)
@@ -79,7 +67,7 @@
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "4df02ae3-d547-46d6-94b9-0e22da389f4e")
+		(uuid "53d47b0a-a5b3-4496-b558-573bf9de82e7")
 	)
 	(fp_line
 		(start 10 -100)
@@ -89,7 +77,7 @@
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "eeae8512-8cb9-469b-a45d-297af951c64b")
+		(uuid "56c56bcf-e6ca-496b-aba9-e7bf87f9b28b")
 	)
 	(fp_line
 		(start 11 0)
@@ -99,7 +87,7 @@
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "7111fd64-904d-479f-8dcc-d6c3d4a2d547")
+		(uuid "1c58e213-604e-45d7-ba02-ee642eecf6b5")
 	)
 	(fp_line
 		(start 65 0)
@@ -109,7 +97,7 @@
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "a473e9ce-c9a8-40fb-bfd6-53ead8b4cceb")
+		(uuid "3b3fee8b-0f86-4603-9b54-b8b81bc5ba17")
 	)
 	(fp_line
 		(start 75 -90)
@@ -119,7 +107,7 @@
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "3c7a3fa8-6952-4b48-a9cc-f7a98c505a4a")
+		(uuid "451f7145-dda3-4f71-bed2-1b0163b687e6")
 	)
 	(fp_arc
 		(start 0 -90)
@@ -130,7 +118,7 @@
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "63b5218c-d2de-4e9e-a126-9f2d13b8a149")
+		(uuid "45307625-b322-4ffa-89f5-b6dfb8924d15")
 	)
 	(fp_arc
 		(start 10 0)
@@ -141,7 +129,7 @@
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "37ee08b1-e9b5-4c42-8aaa-18bae8b507c0")
+		(uuid "47e04731-3d62-4c97-a26e-360c2988f74e")
 	)
 	(fp_arc
 		(start 65 -100)
@@ -152,7 +140,7 @@
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "fb8a0985-8b99-482d-84ed-83a4de17c8ef")
+		(uuid "928402e2-0caf-4641-bdec-a55592a3067b")
 	)
 	(fp_arc
 		(start 75 -10)
@@ -163,7 +151,7 @@
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "f5afeaa4-f9f9-4ebf-8a27-9eb81d354bf6")
+		(uuid "f9122c3e-6480-4653-949a-e5d4954058a8")
 	)
 	(fp_circle
 		(center 8.6 -8)
@@ -172,9 +160,9 @@
 			(width 0.254)
 			(type default)
 		)
-		(fill none)
+		(fill no)
 		(layer "Edge.Cuts")
-		(uuid "d79fa79d-0b4e-4f8b-9d71-ea76e2291328")
+		(uuid "f24aa32a-5961-4e15-b47a-12b0631aaa22")
 	)
 	(fp_circle
 		(center 9 -92.4)
@@ -183,9 +171,9 @@
 			(width 0.254)
 			(type default)
 		)
-		(fill none)
+		(fill no)
 		(layer "Edge.Cuts")
-		(uuid "5c07fdd7-3516-4b3b-a400-ea8fe2d8f303")
+		(uuid "acd1808d-afec-4647-808a-58c3fc8baef8")
 	)
 	(fp_circle
 		(center 66.6 -7.6)
@@ -194,9 +182,9 @@
 			(width 0.254)
 			(type default)
 		)
-		(fill none)
+		(fill no)
 		(layer "Edge.Cuts")
-		(uuid "aff708d1-75de-4bd3-a9bb-0f7050509e42")
+		(uuid "ac9f1dbd-aeb1-438b-be65-c40835cae165")
 	)
 	(fp_circle
 		(center 67 -92)
@@ -205,8 +193,9 @@
 			(width 0.254)
 			(type default)
 		)
-		(fill none)
+		(fill no)
 		(layer "Edge.Cuts")
-		(uuid "6098e918-6a8b-4fd2-8af8-ffab68bca60e")
+		(uuid "70a23cc1-4485-41cc-8c3d-199eb6640894")
 	)
+	(embedded_fonts no)
 )

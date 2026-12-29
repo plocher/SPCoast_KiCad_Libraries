@@ -1,0 +1,95 @@
+(footprint "SILK_Label-CA-Prop65"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "State of California Proposition 65 Warning")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "777cd376-3227-4294-9989-d5d6d6ca8c1f")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Val**"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "2014ff2f-2bd5-40dc-baba-2bf3ca24d0c4")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9d98abb1-cf22-41db-8839-c37b2a06790c")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1495c875-7a0f-4d23-a54d-1d4ed1d65fa3")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr exclude_from_pos_files exclude_from_bom)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_text user "CALIFORNIA PROPOSITION 65 WARNING"
+		(at 0 0.635 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "1517d553-e978-4323-8432-09f6d06a39be")
+		(effects
+			(font
+				(size 0.762 0.762)
+				(thickness 0.1016)
+			)
+			(justify left)
+		)
+	)
+	(fp_text user "WARNING: This product contains chemicals known to the State of California"
+		(at 0 2.54 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "410a52f1-2487-4431-be52-0d3c46745b71")
+		(effects
+			(font
+				(size 0.762 0.762)
+				(thickness 0.1016)
+			)
+			(justify left)
+		)
+	)
+	(fp_text user " to cause cancer and birth defects or other reproductive harm."
+		(at 5.715 4.445 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "15030574-db70-44c7-a9da-7fc5dc3ca1cc")
+		(effects
+			(font
+				(size 0.762 0.762)
+				(thickness 0.1016)
+			)
+			(justify left bottom)
+		)
+	)
+	(embedded_fonts no)
+)

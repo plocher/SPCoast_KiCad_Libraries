@@ -1,7 +1,7 @@
 (footprint "RJ12_Amphenol_54601-x06_Horizontal"
-	(version 20240108)
+	(version 20241229)
 	(generator "pcbnew")
-	(generator_version "8.0")
+	(generator_version "9.0")
 	(layer "F.Cu")
 	(descr "RJ12 6P6C horizontal socket, plastic body, tab down, https://cdn.amphenol-icc.com/media/wysiwyg/files/drawing/c-bmj-0082.pdf")
 	(tags "RJ12 connector")
@@ -23,19 +23,6 @@
 		(effects
 			(font
 				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
-	(property "Footprint" ""
-		(at 0 0 0)
-		(unlocked yes)
-		(layer "F.Fab")
-		(hide yes)
-		(uuid "5d5acd7f-7c84-4c8c-b8e9-4974ddfdc836")
-		(effects
-			(font
-				(size 1.27 1.27)
 				(thickness 0.15)
 			)
 		)
@@ -391,15 +378,16 @@
 		(remove_unused_layers no)
 		(uuid "60f6db18-30e9-4101-8493-69a06b5b3fba")
 	)
-	(model "${KICAD_SPCOAST_3DMODELS}/RJ12-6p6c-shield-3d.stp"
+	(embedded_fonts no)
+	(model "${KICAD_SPCOAST_LIB}/3dmodels/SPCoast.3dshapes/RJE031660110.STEP"
 		(offset
-			(xyz 3.175 -17.145 6.35)
+			(xyz 3.2 -16.75 0)
 		)
 		(scale
 			(xyz 1 1 1)
 		)
 		(rotate
-			(xyz -90 0 0)
+			(xyz -90 -0 -0)
 		)
 	)
 )

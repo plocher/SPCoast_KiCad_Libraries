@@ -1,14 +1,14 @@
 (footprint "SILK_Label-CA65"
-	(version 20240108)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "8.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
 	(descr "CALIFORNIA PROPOSITION 65 WARNING WARNING: This product contains chemicals known to the State of California to cause cancer and birth defects or other reproductive harm. California law requires this warning to be  given to customers in the State of California")
 	(property "Reference" "Ref**"
 		(at 0 0 0)
 		(layer "F.SilkS")
 		(hide yes)
-		(uuid "d9a72211-4f99-4dbe-8b57-c72584ee6f40")
+		(uuid "376e86db-f01c-46a6-8f55-d2abd91b668d")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20,19 +20,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "dbe231ba-8edc-417a-9790-e71af4e2b786")
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.15)
-			)
-		)
-	)
-	(property "Footprint" ""
-		(at 0 0 0)
-		(layer "F.Fab")
-		(hide yes)
-		(uuid "734d969f-ee98-4e43-b8b9-db69aa6af8b0")
+		(uuid "c9ef4271-0c9b-4539-9e56-63dbdcc1b43f")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -44,7 +32,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "76dde5ce-20d1-4026-86cb-1a4888eccb65")
+		(uuid "498f8c10-40a9-4cea-9ee9-3c58f14bf803")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -56,7 +44,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "b452d14e-4bbe-448f-9c1f-16fd835e3af9")
+		(uuid "9f2f787e-4ebd-4509-b02f-15e2e914022d")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -64,50 +52,13 @@
 			)
 		)
 	)
-	(fp_text user "California law requires this warning to be  given to customers"
-		(at 0 1.27 0)
-		(unlocked yes)
-		(layer "F.SilkS")
-		(uuid "45aad41d-ba07-469a-95a1-820928197884")
-		(effects
-			(font
-				(size 1.016 1.016)
-				(thickness 0.0381)
-			)
-			(justify left)
-		)
-	)
-	(fp_text user "in the State of California"
-		(at 0 2.54 0)
-		(unlocked yes)
-		(layer "F.SilkS")
-		(uuid "45f03164-d95b-44d1-a967-d0b4538d9ae9")
-		(effects
-			(font
-				(size 1.016 1.016)
-				(thickness 0.0381)
-			)
-			(justify left)
-		)
-	)
-	(fp_text user "   CALIFORNIA PROPOSITION 65 WARNING"
-		(at 3.81 -4.064 0)
-		(unlocked yes)
-		(layer "F.SilkS")
-		(uuid "4a055862-6576-43e5-a28d-5525a745c2ce")
-		(effects
-			(font
-				(size 1.016 1.016)
-				(thickness 0.0381)
-			)
-			(justify left)
-		)
-	)
+	(attr exclude_from_pos_files exclude_from_bom)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_text user "  This product contains chemicals known to the State of California"
 		(at -1.524 -1.27 0)
 		(unlocked yes)
 		(layer "F.SilkS")
-		(uuid "a37e4905-7702-461f-92e3-bb46aa0bf35a")
+		(uuid "e83ff6bd-f542-47cc-b4e0-bd4865888723")
 		(effects
 			(font
 				(size 1.016 1.016)
@@ -120,7 +71,7 @@
 		(at 0 0 0)
 		(unlocked yes)
 		(layer "F.SilkS")
-		(uuid "d5494a2b-1c9a-413a-9da5-2f630a540ce5")
+		(uuid "52356fdd-bfec-461d-8acf-235d59050e4d")
 		(effects
 			(font
 				(size 1.016 1.016)
@@ -129,4 +80,44 @@
 			(justify left)
 		)
 	)
+	(fp_text user "California law requires this warning to be  given to customers"
+		(at 0 1.27 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "cf95a2f1-d276-4672-91de-7939a4e481f1")
+		(effects
+			(font
+				(size 1.016 1.016)
+				(thickness 0.0381)
+			)
+			(justify left)
+		)
+	)
+	(fp_text user "in the State of California"
+		(at 0 2.54 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "76fe8bde-c92f-42ee-aa59-ce2da8eeefcb")
+		(effects
+			(font
+				(size 1.016 1.016)
+				(thickness 0.0381)
+			)
+			(justify left)
+		)
+	)
+	(fp_text user "   CALIFORNIA PROPOSITION 65 WARNING"
+		(at 3.81 -4.064 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "f7fbb3e9-294f-45f1-8b27-169368e2160d")
+		(effects
+			(font
+				(size 1.016 1.016)
+				(thickness 0.0381)
+			)
+			(justify left)
+		)
+	)
+	(embedded_fonts no)
 )
