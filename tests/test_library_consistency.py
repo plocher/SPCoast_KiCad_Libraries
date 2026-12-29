@@ -17,6 +17,7 @@ TEMPLATES_DIR = REPO_ROOT / "templates"
 WORKSHEET_FILE = REPO_ROOT / "resources" / "SPCoast.kicad_wks"
 
 SPCOAST_MODEL_PREFIX = "${KICAD_SPCOAST_LIB}/3dmodels/SPCoast.3dshapes/"
+SPCOAST_CLOUD_MODEL_PREFIX = "${KICAD_SPCOAST_3DMODELS}/"
 KICAD10_MODEL_PREFIX = "${KICAD10_3DMODEL_DIR}/"
 MODEL_EXTENSIONS = {".step", ".stp", ".wrl", ".wings"}
 
@@ -223,6 +224,12 @@ def test_footprint_3d_model_paths_are_standardized_and_exist() -> None:
                 errors.append(
                     f"{ref.footprint_name}: missing SPCoast 3D model '{rel_name}'"
                 )
+        elif path.startswith(SPCOAST_CLOUD_MODEL_PREFIX):
+            rel_name = path[len(SPCOAST_CLOUD_MODEL_PREFIX) :]
+            if "/" in rel_name or not (MODELS_DIR / rel_name).is_file():
+                errors.append(
+                    f"{ref.footprint_name}: missing SPCoast 3D model '{rel_name}'"
+                )
         elif path.startswith(KICAD10_MODEL_PREFIX):
             rel_path = path[len(KICAD10_MODEL_PREFIX) :]
             if path.lower().endswith(".wrl"):
@@ -284,6 +291,6 @@ def test_mrcs_kilm_template_is_valid() -> None:
             f"Template PCB uses missing footprint SPCoast:{fp_ref}"
         )
     for model_path in re.findall(r"\(model \"([^\"]+)\"", pcb_text):
-        assert model_path.startswith((SPCOAST_MODEL_PREFIX, KICAD10_MODEL_PREFIX)), (
-            f"Non-portable 3D model path in MRCS template PCB: {model_path}"
-        )
+        assert model_path.startswith(
+            (SPCOAST_MODEL_PREFIX, SPCOAST_CLOUD_MODEL_PREFIX, KICAD10_MODEL_PREFIX)
+        ), f"Non-portable 3D model path in MRCS template PCB: {model_path}"
