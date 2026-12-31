@@ -73,42 +73,57 @@ To use the SPCoast title block in a schematic or PCB:
 
 ## Maintainer Workflow
 
-### Authoring Rules
+### Workspace Setup
 
-- Create a feature branch before you make changes. Do not commit directly to `main`.
-- Set every symbol `Footprint` property to a single `Library:Footprint` value (or leave it blank and put wildcards in `ki_fp_filters`).
-- Do not reference machine-local libraries or absolute filesystem paths.
-- Reference SPCoast 3D models as `${KICAD_SPCOAST_LIB}/3dmodels/SPCoast.3dshapes/<file>` (or `${KICAD_SPCOAST_3DMODELS}/<file>`).
-- Reference standard KiCad 10 3D models as `${KICAD10_3DMODEL_DIR}/<Library>.3dshapes/<model>.step`. KiCad 10 does not ship `.wrl` files in its standard 3D library.
+Keep a single git clone registered with KiLM. KiCad reads and writes directly to that clone, so saving in KiCad edits your checked-out branch in place.
 
-### Import Vendor Parts
+If you work across multiple computers, do not share a cloud-synced `.git/` folder concurrently. Clone the repository to a local folder on each computer and sync changes through GitHub.
 
-Import SamacSys, Mouser, UltraLibrarian, or SnapMagic archives directly into `SPCoast`:
+### Day-to-Day Development Loop
+
+1. Create a feature branch before you edit any library files:
 
 ```sh
 cd SPCoast_KiCad_Libraries
+git switch main && git pull
+git switch -c feat/my-library-update
+```
+
+Do not run `kilm sync` while you work on a feature branch because `kilm sync` runs `git pull`.
+
+2. Edit symbols or footprints in KiCad's Symbol Editor or Footprint Editor and save. You do not need to run `kilm setup` when you add or edit parts inside `SPCoast`.
+3. To import a vendor archive (SamacSys, Mouser, UltraLibrarian, or SnapMagic), close KiCad's Symbol Editor first so it does not overwrite `SPCoast.kicad_sym`. Then run `kilm import` and reopen Symbol Editor:
+
+```sh
 kilm import /path/to/vendor-part.zip
 ```
 
-### Add or Update 3D Models
-
-When you add or remove files in `3dmodels/SPCoast.3dshapes/` manually, refresh `model_count` in `.kilm_metadata`:
+4. To add or remove a 3D model manually, update the file in `3dmodels/SPCoast.3dshapes/` and reference `${KICAD_SPCOAST_LIB}/3dmodels/SPCoast.3dshapes/<file>` in the footprint. Refresh `model_count` in `.kilm_metadata`:
 
 ```sh
-cd SPCoast_KiCad_Libraries
 kilm add-3d --directory 3dmodels/SPCoast.3dshapes
 ```
 
-### Update or Add Project Templates
-
-Build or refresh a KiLM template from a clean KiCad project folder:
+5. If you add a new top-level `.kicad_sym` file or `.pretty` folder, run `kilm setup` and restart KiCad to register the new library table entry.
+6. To add or update a project template, build it from a clean project directory and test it in `/tmp`:
 
 ```sh
 kilm template make <TemplateName> /path/to/source-project \
   --output-directory templates/<TemplateName> \
   --description "Short template description" \
   --force
+kilm template create SmokeTest /tmp --template <TemplateName>
 ```
+
+7. Verify your changes in a KiCad project (**Update Symbol from Library**, **Update Footprint from Library**, and 3D Viewer). Inspect `git diff` and run the consistency checks before you commit.
+
+### Authoring Rules
+
+- Never commit directly to `main`.
+- Set every symbol `Footprint` property to one `Library:Footprint` value, or leave it blank and put patterns in `ki_fp_filters`.
+- Do not reference machine-local libraries or absolute filesystem paths.
+- Reference SPCoast 3D models as `${KICAD_SPCOAST_LIB}/3dmodels/SPCoast.3dshapes/<file>` (or `${KICAD_SPCOAST_3DMODELS}/<file>`).
+- Reference standard KiCad 10 3D models as `${KICAD10_3DMODEL_DIR}/<Library>.3dshapes/<model>.step`. KiCad 10 does not include `.wrl` files in its standard 3D library.
 
 ### Validate and Publish Changes
 
