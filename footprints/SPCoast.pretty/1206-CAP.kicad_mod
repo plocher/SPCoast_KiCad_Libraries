@@ -1,7 +1,7 @@
 (footprint "1206-CAP"
-	(version 20240108)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "8.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
 	(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 	(tags "capacitor")
@@ -9,7 +9,7 @@
 		(at 0 -1.85 0)
 		(layer "F.SilkS")
 		(hide yes)
-		(uuid "83cc328c-b7a6-47b2-9ffa-7ac49f4468d0")
+		(uuid "3c511218-7701-464e-bfd5-08d82dc4f10e")
 		(effects
 			(font
 				(size 1.016 1.016)
@@ -20,23 +20,10 @@
 	(property "Value" "uF"
 		(at 0 1.85 0)
 		(layer "F.Fab")
-		(uuid "136faa66-2c23-42b0-a119-0aec3575d644")
+		(uuid "104cab10-de83-4a88-ba3c-fcac1c2fd61f")
 		(effects
 			(font
 				(size 1.016 1.016)
-				(thickness 0.1524)
-			)
-		)
-	)
-	(property "Footprint" "SPCoast:1206-CAP"
-		(at 0 3.302 0)
-		(unlocked yes)
-		(layer "F.Fab")
-		(hide yes)
-		(uuid "234f3a8d-c047-4f59-9b16-3f2037e84f3a")
-		(effects
-			(font
-				(size 1.27 1.27)
 				(thickness 0.1524)
 			)
 		)
@@ -46,7 +33,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "a49826e4-f89d-492b-ac1b-e13fe1f87070")
+		(uuid "a8519d0f-6a76-42a6-97df-2b6f0982496e")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -59,7 +46,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "b39cd647-b998-4195-bddd-06697bdfd131")
+		(uuid "a7b44a3e-3f43-4095-879b-a8f28da5ca5e")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -68,6 +55,7 @@
 		)
 	)
 	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
 		(start -2.304682 -1.147306)
 		(end 2.295318 -1.147306)
@@ -76,7 +64,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "f45167aa-62db-4092-9585-fa8690cae92d")
+		(uuid "8f5df490-90d1-4bf3-99c7-4a2d4486d5ff")
 	)
 	(fp_line
 		(start -2.304682 1.152694)
@@ -86,7 +74,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "49c6d76e-4264-4002-ad91-234c172fec07")
+		(uuid "dae7344f-9ed2-4afd-aff0-9c896213cfff")
 	)
 	(fp_line
 		(start -0.711252 -0.91)
@@ -96,7 +84,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "27e337f5-2211-4740-bb6e-3c02c95b9b94")
+		(uuid "339629d7-9d2d-43c1-ad02-732d7ff68d18")
 	)
 	(fp_line
 		(start -0.711252 0.91)
@@ -106,7 +94,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "f000500b-0b09-41d6-88f1-cc2dbff6a9a2")
+		(uuid "db0b60a4-d3fd-4093-bc5c-88c27188618e")
 	)
 	(fp_line
 		(start -0.1524 -0.4476)
@@ -116,7 +104,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "58f6e145-c790-4b85-9d2d-4f2a1b10e162")
+		(uuid "673fff98-1885-4d4a-82f0-beaec295b626")
 	)
 	(fp_line
 		(start -0.1524 -0.0476)
@@ -126,7 +114,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "017c6799-11ad-4392-ba28-bd4685e35256")
+		(uuid "bb38b409-8c3c-4491-bd9a-2515a21a4345")
 	)
 	(fp_line
 		(start 0.1524 -0.4318)
@@ -136,7 +124,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "8f90d151-1821-4d6b-a4fd-3f75bd3e57ee")
+		(uuid "a2d2dc8f-1c84-4202-9c30-e0c2f8ca0009")
 	)
 	(fp_line
 		(start 0.1524 -0.0318)
@@ -146,7 +134,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "da4bbcad-f270-448c-a346-7800728d29af")
+		(uuid "67faacdc-bd43-4984-9f72-f11b059432cf")
 	)
 	(fp_line
 		(start 2.295318 -1.147306)
@@ -156,7 +144,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "7b548358-717a-4c81-a083-22f60b221dc3")
+		(uuid "7b7f6a64-eaf3-42c0-b7be-bf6eba830bf7")
 	)
 	(fp_line
 		(start 2.295318 1.152694)
@@ -166,7 +154,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "06b083c4-bc32-43ae-850b-9967bc384940")
+		(uuid "d2c0b280-cce3-44c4-ba5e-1c26682922b9")
 	)
 	(fp_line
 		(start -2.3 -1.15)
@@ -176,7 +164,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "fa8d40b2-36cb-4eb6-b0a2-586749373756")
+		(uuid "56e6ab8b-f3fc-4340-9468-29042ad57d58")
 	)
 	(fp_line
 		(start -2.3 1.15)
@@ -186,7 +174,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "8e560052-91dd-4eb9-810d-5ed2ebc18daa")
+		(uuid "e50c2a12-cc47-46c8-861f-38f0f057c1c1")
 	)
 	(fp_line
 		(start 2.3 -1.15)
@@ -196,7 +184,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "01d1e36f-7327-46b8-96bb-5ed95763498f")
+		(uuid "38cf98cd-bf20-45ad-8c74-838e20395ba9")
 	)
 	(fp_line
 		(start 2.3 1.15)
@@ -206,7 +194,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "a6a30906-815c-4e1b-b7c1-0e95ad18419b")
+		(uuid "f711ecf2-6b61-4d4b-9ced-3a9335ec5ed2")
 	)
 	(fp_line
 		(start -1.6 -0.8)
@@ -216,7 +204,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "12564c73-e78a-4a67-b910-07f7917dbd6a")
+		(uuid "1712eabc-ec6f-4572-af35-0f390cb919b1")
 	)
 	(fp_line
 		(start -1.6 0.8)
@@ -226,7 +214,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "f2d5fbda-8bd2-4451-8142-95b76dea9a58")
+		(uuid "c24505a3-a5e3-47ba-9e9d-40245f644c4d")
 	)
 	(fp_line
 		(start 1.6 -0.8)
@@ -236,7 +224,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "60a21757-6acc-4fcf-bd92-a41fc55bcb3b")
+		(uuid "2cd09b85-7792-408d-90cd-270f9e43cf1e")
 	)
 	(fp_line
 		(start 1.6 0.8)
@@ -246,12 +234,12 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "e18a45df-6ee8-4cca-b760-a239cabfb336")
+		(uuid "cfdc349a-2dab-482d-9ab5-7a5b7c97f504")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "262df469-fc4d-44a4-b992-f26a9c974233")
+		(uuid "cec6fcd3-0ab1-47dc-b75a-149d14e63699")
 		(effects
 			(font
 				(size 0.5 0.5)
@@ -262,18 +250,19 @@
 	(pad "1" smd roundrect
 		(at -1.475 0)
 		(size 1.15 1.8)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.217391)
-		(uuid "2283549c-f5fa-445f-8887-4ad2bb854e3f")
+		(uuid "27b51007-c6a3-491e-8642-9b1659426ac6")
 	)
 	(pad "2" smd roundrect
 		(at 1.475 0)
 		(size 1.15 1.8)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.217391)
-		(uuid "9774dcc9-5357-4a7d-8e93-370dc1237420")
+		(uuid "aba50608-0b79-4632-abfa-7e7a102f4cf4")
 	)
-	(model "${KICAD8_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1206_3216Metric.wrl"
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1206_3216Metric.step"
 		(offset
 			(xyz 0 0 0)
 		)

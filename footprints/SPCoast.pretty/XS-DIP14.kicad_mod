@@ -1,0 +1,154 @@
+(footprint "XS-DIP14"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -0.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "309f9567-b36e-4e83-a2f3-13605fb51549")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "XS-DIP14"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "dd698c18-e115-4d87-a986-b54bb0fd6239")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "283d24a5-01da-455e-a429-ddd2ff5aa71a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "975cebbe-1e3c-4125-941b-183f5cd91335")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.524 -1.524)
+		(end -1.524 16.764)
+		(stroke
+			(width 0.16)
+			(type dash)
+		)
+		(layer "F.SilkS")
+		(uuid "4b002620-7037-4518-b8e3-2d11ab9d2f51")
+	)
+	(fp_line
+		(start -1.524 16.764)
+		(end 9.144 16.764)
+		(stroke
+			(width 0.16)
+			(type dash)
+		)
+		(layer "F.SilkS")
+		(uuid "ad5152e3-869f-4af9-aaa9-d3d851a2744a")
+	)
+	(fp_line
+		(start 2.81 -1.524)
+		(end -1.524 -1.524)
+		(stroke
+			(width 0.16)
+			(type dash)
+		)
+		(layer "F.SilkS")
+		(uuid "48bc0c7d-f811-46e1-af6e-af249e76bd9d")
+	)
+	(fp_line
+		(start 9.144 -1.524)
+		(end 4.81 -1.524)
+		(stroke
+			(width 0.16)
+			(type dash)
+		)
+		(layer "F.SilkS")
+		(uuid "bf925099-eb62-470e-9c7a-ced92c73061e")
+	)
+	(fp_line
+		(start 9.144 16.764)
+		(end 9.144 -1.524)
+		(stroke
+			(width 0.16)
+			(type dash)
+		)
+		(layer "F.SilkS")
+		(uuid "ab019710-8644-4fd8-b059-ed8c47cef6e7")
+	)
+	(fp_arc
+		(start 4.81 -1.524)
+		(mid 3.81 -0.524)
+		(end 2.81 -1.524)
+		(stroke
+			(width 0.16)
+			(type dash)
+		)
+		(layer "F.SilkS")
+		(uuid "87dd7e2a-c8be-4adb-b4c7-fe772c40d3cf")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 0 -0.27)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "048c2c78-ec0f-4eef-9005-8ac4fcee195c")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 9.906 7.62 90)
+		(layer "F.Fab")
+		(uuid "2faceb88-be03-4dc8-ae37-c0deddd360ac")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Package_DIP.3dshapes/DIP-14_W7.62mm_Socket.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

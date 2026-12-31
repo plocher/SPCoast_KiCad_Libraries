@@ -1,14 +1,14 @@
 (footprint "SILK_Label-Current-Source"
-	(version 20240108)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "8.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
 	(descr "Marking for LCB devices")
 	(property "Reference" "Ref**"
 		(at 0 0 0)
 		(layer "F.SilkS")
 		(hide yes)
-		(uuid "c044d77f-e9c8-46d1-a7f6-241c32b6ac04")
+		(uuid "4f757d92-e8af-42c7-b5be-925d948bf9ec")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -20,7 +20,7 @@
 		(at -2.8194 0.508 0)
 		(unlocked yes)
 		(layer "F.SilkS")
-		(uuid "83a86468-77ba-4a5f-8a8f-d9b876b35251")
+		(uuid "40f8f73e-6c43-4eb9-9494-62226253d308")
 		(effects
 			(font
 				(size 0.93472 0.93472)
@@ -29,23 +29,11 @@
 			(justify left bottom)
 		)
 	)
-	(property "Footprint" ""
-		(at 0 0 0)
-		(layer "F.Fab")
-		(hide yes)
-		(uuid "bde202a5-e99d-4c0c-a751-b07ff538fbb9")
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.15)
-			)
-		)
-	)
 	(property "Datasheet" ""
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "71e2f475-2c18-4f9c-ac91-872d4603aa4d")
+		(uuid "21955cfb-9f08-4411-9940-6d0585f71d69")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -57,7 +45,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "df464c19-e9d3-40b4-a89c-b611d73bf327")
+		(uuid "23337c24-1662-4211-84f0-4c4e181fa440")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -65,6 +53,8 @@
 			)
 		)
 	)
+	(attr exclude_from_pos_files exclude_from_bom)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
 		(start -3.175 1.4224)
 		(end -3.175 -1.6256)
@@ -73,7 +63,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "597748db-9f30-4921-a214-1b908cc5c47c")
+		(uuid "5053a1e5-e41f-46ff-a00e-a0d9c0c74801")
 	)
 	(fp_line
 		(start -2.667 -2.1336)
@@ -83,7 +73,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "672af436-c2fa-4861-9b57-6978dc5f8197")
+		(uuid "7bf09429-87ee-4d4a-8604-63ce8b910f66")
 	)
 	(fp_line
 		(start 2.794 1.9304)
@@ -93,7 +83,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "913bc5db-6c44-41a7-8e26-6bccbcaebaa3")
+		(uuid "c6cca0fb-9836-400f-af16-e253b6c3df63")
 	)
 	(fp_line
 		(start 3.0226 -0.9906)
@@ -103,7 +93,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "0e2f7151-6899-4e45-b2c3-4ff56c9582fa")
+		(uuid "5462d99c-d505-4bb5-8efb-314077720c67")
 	)
 	(fp_line
 		(start 3.0226 0.7874)
@@ -113,7 +103,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "9ebb9dec-bc44-406e-8521-f4c9b965d0a9")
+		(uuid "4c662689-302a-413a-ac26-78c08f6925f4")
 	)
 	(fp_line
 		(start 3.302 1.4224)
@@ -123,7 +113,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "2f3e93cc-9043-4bb5-ab0d-825887ddd975")
+		(uuid "63ff81fe-8dab-4271-906b-d793eda95a1f")
 	)
 	(fp_line
 		(start 3.4036 -0.2286)
@@ -133,7 +123,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "f89fa158-d4d4-4a28-9661-c99491e8c14b")
+		(uuid "e4c79767-de02-4e17-9078-0c968d52f28d")
 	)
 	(fp_line
 		(start 3.4036 0.2794)
@@ -143,7 +133,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "e65aa42f-cfbf-41b9-9c9e-71cae0704265")
+		(uuid "b6d3373a-59f1-40b3-9672-e2c2a0d9a063")
 	)
 	(fp_line
 		(start 5.3086 0.0254)
@@ -153,7 +143,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "6992b3f0-4d60-4901-af07-05decb0d3883")
+		(uuid "3404d499-648a-4e8e-b862-38fb4da95a59")
 	)
 	(fp_line
 		(start 5.3086 0.0254)
@@ -163,7 +153,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "2af68554-24fd-4b7f-b2fb-6d6a8b2e8cea")
+		(uuid "4292b02e-e2ec-473a-b134-567b7382c941")
 	)
 	(fp_arc
 		(start -3.175 -1.6256)
@@ -174,7 +164,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "47000667-8d4f-4f75-bb2f-85bdc86a5473")
+		(uuid "25649808-ee79-48d9-9afd-9139cd6ac82e")
 	)
 	(fp_arc
 		(start -2.667 1.9304)
@@ -185,7 +175,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "c57be74a-21e0-4d76-9afc-41c34f1a3d03")
+		(uuid "711f8694-98b7-4287-801f-00cab5ee096c")
 	)
 	(fp_arc
 		(start 2.794 -2.1336)
@@ -196,7 +186,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "46bcd4ec-fb07-4c60-b3f0-b002dae821d8")
+		(uuid "5144bced-5af1-4597-ba24-27b7fe6dcc87")
 	)
 	(fp_arc
 		(start 3.302 1.5494)
@@ -207,6 +197,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "48c80b88-7167-4a60-afa7-309fac957fdd")
+		(uuid "ac8debe6-4b8c-4a8b-acb9-925e8949da94")
 	)
+	(embedded_fonts no)
 )

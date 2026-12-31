@@ -1,7 +1,7 @@
 (footprint "SOT-23"
-	(version 20240108)
+	(version 20241229)
 	(generator "pcbnew")
-	(generator_version "8.0")
+	(generator_version "9.0")
 	(layer "F.Cu")
 	(descr "DIODE")
 	(property "Reference" "REF**"
@@ -28,18 +28,6 @@
 				(thickness 0.1016)
 			)
 			(justify left bottom)
-		)
-	)
-	(property "Footprint" ""
-		(at 0 0 0)
-		(layer "F.Fab")
-		(hide yes)
-		(uuid "9cb34f1c-b4d5-4bf4-9de4-8df3a5917141")
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.15)
-			)
 		)
 	)
 	(property "Datasheet" ""
@@ -259,7 +247,7 @@
 	(pad "1" smd rect
 		(at 1.1 0.95 90)
 		(size 1 1.4)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(solder_mask_margin 0.1016)
 		(thermal_bridge_angle 0)
 		(uuid "7f29c6e7-3bf5-463f-aead-5cc03b318d89")
@@ -267,7 +255,7 @@
 	(pad "2" smd rect
 		(at 1.1 -0.95 90)
 		(size 1 1.4)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(solder_mask_margin 0.1016)
 		(thermal_bridge_angle 0)
 		(uuid "1dd2babe-b8fb-46fd-b306-148d131f2f7e")
@@ -275,12 +263,13 @@
 	(pad "3" smd rect
 		(at -1.1 0 90)
 		(size 1 1.4)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(solder_mask_margin 0.1016)
 		(thermal_bridge_angle 0)
 		(uuid "a24ac70d-1a6e-4153-acf8-40b9412adf3f")
 	)
-	(model "${KICAD}/3dmodels/SOT-23-3.step"
+	(embedded_fonts no)
+	(model "${KICAD_SPCOAST_LIB}/3dmodels/SPCoast.3dshapes/SOT-23-3.step"
 		(offset
 			(xyz 0 0 0)
 		)

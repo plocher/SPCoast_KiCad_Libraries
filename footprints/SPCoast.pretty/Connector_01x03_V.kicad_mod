@@ -329,7 +329,7 @@
 		(thermal_bridge_angle 0)
 		(uuid "b1d40d81-a87f-4be2-89cb-4f9f271d51dd")
 	)
-	(model "${KICAD}/3dmodels/PinHeader_1x03_P2.54mm_Vertical.step"
+	(model "${KICAD_SPCOAST_LIB}/3dmodels/SPCoast.3dshapes/PinHeader_1x03_P2.54mm_Vertical.step"
 		(offset
 			(xyz 0 0 0)
 		)

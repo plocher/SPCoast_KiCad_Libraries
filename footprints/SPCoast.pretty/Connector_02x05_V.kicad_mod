@@ -328,7 +328,7 @@
 		(remove_unused_layers no)
 		(uuid "59efc5fa-a76b-45f3-800c-3513da7f1327")
 	)
-	(model "${KICAD8_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_2x05_P2.54mm_Vertical.wrl"
+	(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_2x05_P2.54mm_Vertical.step"
 		(offset
 			(xyz 0 0 0)
 		)

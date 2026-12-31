@@ -1,13 +1,13 @@
 (footprint "SILK_BoardID"
-	(version 20240108)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "8.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
 	(property "Reference" "REF**"
 		(at 3 -6 0)
 		(layer "F.SilkS")
 		(hide yes)
-		(uuid "07504882-06ae-4050-b1db-3bbc379d3782")
+		(uuid "23153455-5ee8-4cf0-b233-837d76e9bf59")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15,36 +15,24 @@
 			)
 		)
 	)
-	(property "Value" "ProjectName"
+	(property "Value" "${TITLE}"
 		(at -0.77 0.175 0)
 		(unlocked yes)
 		(layer "F.SilkS")
-		(uuid "e6605e70-0a25-41c2-be21-a89ea272cf47")
+		(uuid "ea35f39e-7e29-455c-8cfb-740d41f30d41")
 		(effects
 			(font
-				(size 4 4)
-				(thickness 0.3)
+				(size 2.54 2.54)
+				(thickness 0.2032)
 			)
 			(justify left bottom)
-		)
-	)
-	(property "Footprint" ""
-		(at 0 0 0)
-		(layer "F.Fab")
-		(hide yes)
-		(uuid "17bc0ecd-e7e6-4c25-bec6-cd28ecf3850e")
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.15)
-			)
 		)
 	)
 	(property "Datasheet" ""
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "a48f2036-186d-4c3f-b12b-f9ba3784933e")
+		(uuid "5ac393d5-4259-4808-9039-3b7192e67d11")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -56,7 +44,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "9e465e2b-b2d7-4ef0-9674-c73ef3d49f5c")
+		(uuid "05ab290d-fdc7-494b-86cb-37a0f8dd87b6")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -64,37 +52,62 @@
 			)
 		)
 	)
-	(property "Author" "John Plocher"
+	(property "Author" "${COMMENT1}"
 		(at 19 2 0)
 		(layer "F.SilkS")
-		(uuid "edfeab94-6b2d-460e-8743-cd46a828da92")
+		(uuid "5d985a3d-c484-430b-bb46-4f1be1c40611")
 		(effects
 			(font
-				(size 1.27 1.27)
-				(thickness 0.15)
+				(size 1.016 1.016)
+				(thickness 0.127)
 			)
 		)
 	)
-	(property "Date" "2024.09"
+	(property "Date" "${ISSUE_DATE}"
 		(at 32.5 2 0)
 		(layer "F.SilkS")
-		(uuid "aab11f12-bba7-4e30-a5d0-9436ff3b6378")
+		(uuid "65589ede-cd14-46eb-abc3-2255482b286a")
 		(effects
 			(font
 				(size 1.27 1.27)
-				(thickness 0.15)
+				(thickness 0.127)
 			)
 		)
 	)
-	(property "Version" "v1.0A"
-		(at 4 2 0)
+	(property "Version" "${REVISION}"
+		(at 0.635 2 0)
 		(layer "F.SilkS")
-		(uuid "9e52a897-6e81-4431-b68b-51bc89bface5")
+		(uuid "e5d88517-864d-465d-a7c3-c5d5cbd32384")
 		(effects
 			(font
-				(size 2 2)
-				(thickness 0.3)
+				(size 1.016 1.016)
+				(thickness 0.1524)
 			)
 		)
 	)
+	(property "Field5" "Fab Info"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "fc66607a-5f0c-4a0c-90d5-b4bbe5febbac")
+		(effects
+			(font
+				(size 0.508 0.508)
+				(thickness 0.0508)
+			)
+		)
+	)
+	(property "Company" "${COMPANY}"
+		(at 10 1.905 0)
+		(layer "F.SilkS")
+		(uuid "cefa8eb7-8716-4040-be5b-8da60723a801")
+		(effects
+			(font
+				(size 1.016 1.016)
+				(thickness 0.127)
+			)
+		)
+	)
+	(attr exclude_from_pos_files exclude_from_bom)
+	(duplicate_pad_numbers_are_jumpers no)
+	(embedded_fonts no)
 )

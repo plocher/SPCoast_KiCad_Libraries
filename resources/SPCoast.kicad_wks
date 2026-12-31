@@ -1,7 +1,7 @@
 (kicad_wks
 	(version 20231118)
 	(generator "pl_editor")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(setup
 		(textsize 1.5 1.5)
 		(linewidth 0.15)
@@ -122,7 +122,7 @@
 	)
 	(tbtext "Id: ${#}/${##}"
 		(name "")
-		(pos 24 4.1)
+		(pos 44.32 3.8102)
 		(comment "Sheet id")
 	)
 	(line
@@ -151,14 +151,14 @@
 	)
 	(tbtext "${COMPANY}"
 		(name "")
-		(pos 4.86 30.16)
+		(pos 6.35 14.9202)
 		(font bold)
 		(justify right)
 		(comment "Company name")
 	)
 	(tbtext "${COMMENT2}"
 		(name "")
-		(pos 109 26.92)
+		(pos 109 29.4602)
 		(font
 			(size 2.54 2.54) bold)
 		(comment "Page Description")
@@ -175,21 +175,56 @@
 	)
 	(tbtext "${COMMENT1}"
 		(name "")
-		(pos 27.94 3.81)
+		(pos 3.81 10.795)
 		(font bold)
 		(justify right)
 		(comment "Author")
 	)
 	(tbtext "${COMMENT3}"
 		(name "")
-		(pos 2.7 22.56)
-		(justify right)
+		(pos 107.95 22.5602)
 		(comment "Comment 2")
 	)
 	(tbtext "${COMMENT4}"
 		(name "")
-		(pos 2.7 15.4)
+		(pos 3.81 30.48)
 		(justify right)
 		(comment "Comment 3")
+	)
+	(tbtext "${COMMENT9}"
+		(name "")
+		(pos 3.81 3.81)
+		(justify right)
+		(comment "Comment 3")
+	)
+	(tbtext "${COMMENT5}"
+		(name "")
+		(pos 3.81 27.94)
+		(justify right)
+		(comment "Comment 2")
+	)
+	(tbtext "${COMMENT6}"
+		(name "")
+		(pos 3.81 25.4)
+		(justify right)
+		(comment "Comment 2")
+	)
+	(tbtext "${COMMENT7}"
+		(name "")
+		(pos 26.449 6.9)
+		(justify right)
+		(comment "Comment 2")
+	)
+	(tbtext "${COMMENT7}"
+		(name "")
+		(pos 3.81 22.86)
+		(justify right)
+		(comment "Comment 2")
+	)
+	(tbtext "${COMMENT8}"
+		(name "")
+		(pos 3.81 20.32)
+		(justify right)
+		(comment "Comment 2")
 	)
 )

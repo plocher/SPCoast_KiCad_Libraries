@@ -666,7 +666,7 @@
 			)
 		)
 	)
-	(model "${KICAD}/3rdparty/resources/wemos-d1-mini-kicad/3dshapes/wemos_d1_mini.3dshapes/d1_mini_shield.wrl"
+	(model "${KICAD_SPCOAST_LIB}/3dmodels/SPCoast.3dshapes/d1_mini_shield.wrl"
 		(offset
 			(xyz 13.335 -17.145 4.445)
 		)
@@ -677,7 +677,7 @@
 			(xyz 0 -180 0)
 		)
 	)
-	(model "${KICAD}/3rdparty/resources/wemos-d1-mini-kicad/3dshapes/wemos_d1_mini.3dshapes/TSW-108-05-G-S.wrl"
+	(model "${KICAD_SPCOAST_LIB}/3dmodels/SPCoast.3dshapes/TSW-108-05-G-S.wrl"
 		(offset
 			(xyz -11.43 1.27 0.635)
 		)
@@ -688,7 +688,7 @@
 			(xyz 90 -180 -90)
 		)
 	)
-	(model "${KICAD}/3rdparty/resources/wemos-d1-mini-kicad/3dshapes/wemos_d1_mini.3dshapes/TSW-108-05-G-S.wrl"
+	(model "${KICAD_SPCOAST_LIB}/3dmodels/SPCoast.3dshapes/TSW-108-05-G-S.wrl"
 		(offset
 			(xyz 11.43 1.27 0.635)
 		)
@@ -699,4 +699,206 @@
 			(xyz 90 -180 -90)
 		)
 	)
+
+(fp_line
+    (start -12.7 -16.51)
+    (end -12.7 -12.7)
+    (stroke (width 0.127) (type solid))
+    (layer "F.SilkS")
+  )
+(fp_line
+    (start -12.7 -12.7)
+    (end -12.7 8.89)
+    (stroke (width 0.127) (type solid))
+    (layer "F.SilkS")
+  )
+(fp_line
+    (start -12.7 8.89)
+    (end -10.16 10.16)
+    (stroke (width 0.127) (type solid))
+    (layer "F.SilkS")
+  )
+(fp_line
+    (start -10.16 10.16)
+    (end -10.16 17.78)
+    (stroke (width 0.127) (type solid))
+    (layer "F.SilkS")
+  )
+(fp_arc
+    (start -12.7 -16.51)
+    (mid -11.956051 -18.306051)
+    (end -10.16 -19.05)
+    (stroke (width 0.127) (type solid))
+    (layer "F.SilkS")
+  )
+(fp_line
+    (start -10.16 -19.05)
+    (end 10.16 -19.05)
+    (stroke (width 0.127) (type solid))
+    (layer "F.SilkS")
+  )
+(fp_arc
+    (start 10.16 -19.05)
+    (mid 11.956051 -18.306051)
+    (end 12.7 -16.51)
+    (stroke (width 0.127) (type solid))
+    (layer "F.SilkS")
+  )
+(fp_line
+    (start 12.7 -16.51)
+    (end 12.7 -12.7)
+    (stroke (width 0.127) (type solid))
+    (layer "F.SilkS")
+  )
+(fp_line
+    (start 12.7 -12.7)
+    (end 12.7 17.78)
+    (stroke (width 0.127) (type solid))
+    (layer "F.SilkS")
+  )
+(fp_line
+    (start 12.7 17.78)
+    (end -10.16 17.78)
+    (stroke (width 0.127) (type solid))
+    (layer "F.SilkS")
+  )
+(fp_text user "Reset"
+    (at -7.62 16.51 90)
+    (layer "F.SilkS")
+    (effects (font (size 1.1684 1.1684) (thickness 0.1016)) (justify left bottom))
+  )
+(fp_line
+    (start -12.7 -12.7)
+    (end 12.7 -12.7)
+    (stroke (width 0.127) (type solid))
+    (layer "F.SilkS")
+  )
+(fp_line
+    (start -8.89 -12.7)
+    (end 8.89 -12.7)
+    (stroke (width 0.127) (type solid))
+    (layer "B.CrtYd")
+  )
+(fp_line
+    (start 8.89 -12.7)
+    (end 8.89 -19.05)
+    (stroke (width 0.127) (type solid))
+    (layer "B.CrtYd")
+  )
+(fp_line
+    (start 8.89 -19.05)
+    (end -8.89 -19.05)
+    (stroke (width 0.127) (type solid))
+    (layer "B.CrtYd")
+  )
+(fp_line
+    (start -8.89 -19.05)
+    (end -8.89 -12.7)
+    (stroke (width 0.127) (type solid))
+    (layer "B.CrtYd")
+  )
+(fp_line
+    (start -8.89 -19.05)
+    (end 8.89 -19.05)
+    (stroke (width 0.127) (type solid))
+    (layer "F.CrtYd")
+  )
+(fp_line
+    (start 8.89 -19.05)
+    (end 8.89 -12.7)
+    (stroke (width 0.127) (type solid))
+    (layer "F.CrtYd")
+  )
+(fp_line
+    (start 8.89 -12.7)
+    (end -8.89 -12.7)
+    (stroke (width 0.127) (type solid))
+    (layer "F.CrtYd")
+  )
+(fp_line
+    (start -8.89 -12.7)
+    (end -8.89 -19.05)
+    (stroke (width 0.127) (type solid))
+    (layer "F.CrtYd")
+  )
+(fp_text user "rst"
+    (at -5.715 -10.795 180)
+    (layer "F.SilkS")
+    (effects (font (size 1.1684 1.1684) (thickness 0.1016)) (justify left bottom))
+  )
+(fp_text user "A0"
+    (at -5.715 -8.255 180)
+    (layer "F.SilkS")
+    (effects (font (size 1.1684 1.1684) (thickness 0.1016)) (justify left bottom))
+  )
+(fp_text user "D0"
+    (at -5.715 -5.715 180)
+    (layer "F.SilkS")
+    (effects (font (size 1.1684 1.1684) (thickness 0.1016)) (justify left bottom))
+  )
+(fp_text user "D5"
+    (at -5.715 -3.175 180)
+    (layer "F.SilkS")
+    (effects (font (size 1.1684 1.1684) (thickness 0.1016)) (justify left bottom))
+  )
+(fp_text user "D6"
+    (at -5.715 -0.635 180)
+    (layer "F.SilkS")
+    (effects (font (size 1.1684 1.1684) (thickness 0.1016)) (justify left bottom))
+  )
+(fp_text user "D7"
+    (at -5.715 1.905 180)
+    (layer "F.SilkS")
+    (effects (font (size 1.1684 1.1684) (thickness 0.1016)) (justify left bottom))
+  )
+(fp_text user "D8"
+    (at -5.715 4.445 180)
+    (layer "F.SilkS")
+    (effects (font (size 1.1684 1.1684) (thickness 0.1016)) (justify left bottom))
+  )
+(fp_text user "3v3"
+    (at -5.715 6.985 180)
+    (layer "F.SilkS")
+    (effects (font (size 1.1684 1.1684) (thickness 0.1016)) (justify left bottom))
+  )
+(fp_text user "TX"
+    (at 9.525 -10.795 180)
+    (layer "F.SilkS")
+    (effects (font (size 1.1684 1.1684) (thickness 0.1016)) (justify left bottom))
+  )
+(fp_text user "RX"
+    (at 9.525 -8.255 180)
+    (layer "F.SilkS")
+    (effects (font (size 1.1684 1.1684) (thickness 0.1016)) (justify left bottom))
+  )
+(fp_text user "D1"
+    (at 9.525 -5.715 180)
+    (layer "F.SilkS")
+    (effects (font (size 1.1684 1.1684) (thickness 0.1016)) (justify left bottom))
+  )
+(fp_text user "D2"
+    (at 9.525 -3.175 180)
+    (layer "F.SilkS")
+    (effects (font (size 1.1684 1.1684) (thickness 0.1016)) (justify left bottom))
+  )
+(fp_text user "D3"
+    (at 9.525 -0.635 180)
+    (layer "F.SilkS")
+    (effects (font (size 1.1684 1.1684) (thickness 0.1016)) (justify left bottom))
+  )
+(fp_text user "D4"
+    (at 9.525 1.905 180)
+    (layer "F.SilkS")
+    (effects (font (size 1.1684 1.1684) (thickness 0.1016)) (justify left bottom))
+  )
+(fp_text user "G"
+    (at 9.525 4.445 180)
+    (layer "F.SilkS")
+    (effects (font (size 1.1684 1.1684) (thickness 0.1016)) (justify left bottom))
+  )
+(fp_text user "5v0"
+    (at 9.525 6.985 180)
+    (layer "F.SilkS")
+    (effects (font (size 1.1684 1.1684) (thickness 0.1016)) (justify left bottom))
+  )
 )
